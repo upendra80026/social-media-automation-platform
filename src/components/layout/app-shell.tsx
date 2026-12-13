@@ -18,6 +18,7 @@ import {
   Menu,
   Moon,
   Settings,
+  Share2,
   Sparkles,
   Sun,
   User as UserIcon,
@@ -73,6 +74,7 @@ const NAV_GROUPS = [
     label: "Insights & Account",
     items: [
       { href: "/analytics", label: "Analytics", icon: BarChart3 },
+      { href: "/social-channels", label: "Social Channels", icon: Share2 },
       { href: "/settings", label: "Settings", icon: Settings },
       { href: "/profile", label: "Profile", icon: UserIcon }
     ]
@@ -385,3 +387,4 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
     </div>
   );
 }
+

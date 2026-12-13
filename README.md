@@ -177,7 +177,7 @@ WORKER_CONCURRENCY="5"
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/upendra80026/social-media-automation-platform.git
 cd social-media-automation-platform
 ```
 
@@ -378,3 +378,4 @@ The application has been tested locally with:
 - TypeScript checks, automated tests, and production build.
 
 **Publishing provider:** Mock (Simulated) by default. Real Meta publishing requires separate credentials and configuration.
+
